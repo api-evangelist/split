@@ -89,16 +89,23 @@ Everything profiled for Split is published on APIs.io rather than in this reposi
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Split Webhooks](https://apis.io/asyncapis/split/split-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Split Agentic Access](https://apis.io/agentic-access/split/split-agentic-access/)
 
-#### JSON Schema (46)
+#### JSON Schema (58)
 
 The data models the API reads and writes.
 
+- [AllTreatmentsResult](https://apis.io/schemas/split/split-all-treatments-result/)
 - [AllTreatmentsResult](https://apis.io/schemas/split/split-alltreatmentsresult/)
 - [ApiKey](https://apis.io/schemas/split/split-apikey/)
 - [ApiKeyCreate](https://apis.io/schemas/split/split-apikeycreate/)
@@ -111,20 +118,19 @@ The data models the API reads and writes.
 - [EnvironmentCreate](https://apis.io/schemas/split/split-environmentcreate/)
 - [EnvironmentRef](https://apis.io/schemas/split/split-environmentref/)
 - [EnvironmentUpdate](https://apis.io/schemas/split/split-environmentupdate/)
+- [EvaluationAttributes](https://apis.io/schemas/split/split-evaluation-attributes/)
 - [EvaluationAttributes](https://apis.io/schemas/split/split-evaluationattributes/)
+- [EventProperties](https://apis.io/schemas/split/split-event-properties/)
 - [EventProperties](https://apis.io/schemas/split/split-eventproperties/)
 - [Split Feature Flag](https://apis.io/schemas/split/split-feature-flag/)
+- [FeatureFlagCreate](https://apis.io/schemas/split/split-feature-flag-create/)
 - [Split Feature Flag Definition](https://apis.io/schemas/split/split-feature-flag-definition/)
-- [FeatureFlag](https://apis.io/schemas/split/split-featureflag/)
-- [FeatureFlagCreate](https://apis.io/schemas/split/split-featureflagcreate/)
-- [FeatureFlagDefinition](https://apis.io/schemas/split/split-featureflagdefinition/)
-- [FeatureFlagDefinitionCreate](https://apis.io/schemas/split/split-featureflagdefinitioncreate/)
-- [FeatureFlagDefinitionList](https://apis.io/schemas/split/split-featureflagdefinitionlist/)
-- [FeatureFlagDefinitionUpdate](https://apis.io/schemas/split/split-featureflagdefinitionupdate/)
-- [FeatureFlagList](https://apis.io/schemas/split/split-featureflaglist/)
-- [FeatureFlagUpdate](https://apis.io/schemas/split/split-featureflagupdate/)
-- [Group](https://apis.io/schemas/split/split-group/)
-- …and 21 more published on APIs.io
+- [FeatureFlagDefinitionCreate](https://apis.io/schemas/split/split-feature-flag-definition-create/)
+- [FeatureFlagDefinitionList](https://apis.io/schemas/split/split-feature-flag-definition-list/)
+- [FeatureFlagDefinitionUpdate](https://apis.io/schemas/split/split-feature-flag-definition-update/)
+- [FeatureFlagList](https://apis.io/schemas/split/split-feature-flag-list/)
+- [FeatureFlagUpdate](https://apis.io/schemas/split/split-feature-flag-update/)
+- …and 33 more published on APIs.io
 
 #### JSON Structure (3)
 
@@ -185,6 +191,16 @@ Postman and Open Collection request collections.
 - [Split Admin Events API](https://apis.io/collections/split/postman-split-events-api/)
 - …and 9 more published on APIs.io
 
+#### Overlays (5)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Split Admin Api Phrasing Overlay](https://apis.io/overlays/split/split-admin-api-phrasing-overlay/)
+- [Split Evaluation Api Phrasing Overlay](https://apis.io/overlays/split/split-evaluation-api-phrasing-overlay/)
+- [Split Events Api Phrasing Overlay](https://apis.io/overlays/split/split-events-api-phrasing-overlay/)
+- [Split Feature Flag Definitions Api Phrasing Overlay](https://apis.io/overlays/split/split-feature-flag-definitions-api-phrasing-overlay/)
+- [Split Feature Flags Api Phrasing Overlay](https://apis.io/overlays/split/split-feature-flags-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -223,25 +239,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.split.io/)
 - [Documentation](https://help.split.io/hc/en-us)
+- [Getting started](https://developer.harness.io/hardened-images/get-started/quickstart)
 - [Blog](https://www.split.io/blog/)
-- [Terms of service](https://www.harness.io/legal/terms-of-use)
 - [Privacy policy](https://www.harness.io/legal/privacy)
 - [GitHub](https://github.com/splitio)
 
 ## API Evangelist rating
 
-**Kin Score 36.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 37.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 53.6 |
+| Contract quality | 60.4 |
 | Contract governance | 27.3 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 34.5 |
-| Access clarity | 25.0 |
+| Access clarity | 25.5 |
 
-**Agent readiness 22.1** — agent-aware
+**Agent readiness 25.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -264,8 +280,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/split/](https://apis.io/providers/split/).
 
