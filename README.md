@@ -191,10 +191,11 @@ Postman and Open Collection request collections.
 - [Split Admin Events API](https://apis.io/collections/split/postman-split-events-api/)
 - …and 9 more published on APIs.io
 
-#### Overlays (5)
+#### Overlays (6)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Split Admin Api Overlay](https://apis.io/overlays/split/split-admin-api-overlay/)
 - [Split Admin Api Phrasing Overlay](https://apis.io/overlays/split/split-admin-api-phrasing-overlay/)
 - [Split Evaluation Api Phrasing Overlay](https://apis.io/overlays/split/split-evaluation-api-phrasing-overlay/)
 - [Split Events Api Phrasing Overlay](https://apis.io/overlays/split/split-events-api-phrasing-overlay/)
